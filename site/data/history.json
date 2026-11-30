@@ -296,6 +296,33 @@
           "status": "up"
         }
       ]
+    },
+    {
+      "runId": "46328053854",
+      "at": "2026-11-30T00:18:28.521Z",
+      "results": [
+        {
+          "id": "bracket-lord/site-is-reachable",
+          "status": "up",
+          "ms": 144
+        },
+        {
+          "id": "bracket-lord/home-page-loads-without-errors",
+          "status": "up"
+        },
+        {
+          "id": "bracket-lord/create-a-tournament",
+          "status": "up"
+        },
+        {
+          "id": "bracket-lord/report-a-match-result",
+          "status": "up"
+        },
+        {
+          "id": "bracket-lord/saved-data-survives-a-reload",
+          "status": "up"
+        }
+      ]
     }
   ]
 }
