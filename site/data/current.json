@@ -1,6 +1,6 @@
 {
-  "checkedAt": "2026-12-03T02:28:06.229Z",
-  "runUrl": "https://github.com/666yunoGASAI/bantay/actions/runs/47018770433",
+  "checkedAt": "2026-12-04T04:18:40.213Z",
+  "runUrl": "https://github.com/666yunoGASAI/bantay/actions/runs/47265561306",
   "overall": "up",
   "checks": [
     {
@@ -9,7 +9,7 @@
       "name": "Site is reachable",
       "status": "up",
       "retried": false,
-      "responseTimeMs": 364,
+      "responseTimeMs": 158,
       "uptime": 100
     },
     {
